@@ -23,7 +23,7 @@ npm install @cuonghx/evm-kms-signer
 npm install @aws-sdk/client-kms   # for /aws
 npm install @google-cloud/kms     # for /gcp
 npm install viem                  # for /viem (>= 2.24.0)
-npm install ethers                # for /ethers (v6)
+npm install ethers                # for /ethers (>= 6.17.0)
 ```
 
 | Import | Exports |
